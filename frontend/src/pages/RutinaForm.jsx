@@ -259,6 +259,7 @@ const RutinaForm = () => {
                     value={ejercicio.peso || ''}
                     onChange={(e) => handleEjercicioChange(index, 'peso', e.target.value)}
                     size="small"
+                    InputProps={{ inputProps: { min: 0 } }}
                   />
                 </Grid>
 
